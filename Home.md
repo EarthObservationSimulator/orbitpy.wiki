@@ -1,6 +1,6 @@
 # Welcome to the OrbitPy wiki!
 
-To get started with OrbitPy please read the `README.MD` file in the main repository. OrbitPy consists of several python modules which in turn utilize python-bounded C++ classes (using PyBind11) to achieve most of its functionality. The C++ classes are available within the `propcov` library which sits in the `./procov/` folder. Briefly the relationship diagram is as follows:
+To get started with OrbitPy please read the `README.MD` file in the main repository. OrbitPy consists of several python modules which in turn utilize python-bounded C++ classes (using [pybind11](https://pybind11.readthedocs.io/en/stable/basics.html)) to achieve most of its functionality. The C++ classes are available within the `propcov` library which sits in the `./procov/` folder. Briefly the relationship diagram is as follows:
 
 **TBD**
 
