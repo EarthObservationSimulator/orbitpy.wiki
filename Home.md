@@ -43,15 +43,13 @@ Ensure the items in the below checklist are carried out before creating the pull
 
 * [Branch `GridRefactor` description](https://github.com/EarthObservationSimulator/orbitpy/wiki/Branch-GridRefactor-description)
 
-
-
 ## Main tasks
 
 ### Critical issues to be resolved
 
 - [ ] `Grid` C++ class: Longitude values should be in the range -pi to pi and cannot be in the range 0 to 2pi. Change this behavior. https://github.com/EarthObservationSimulator/orbitpy/issues/1
 - [ ] Make use of `gmatutil` data-structures instead of `Angle Pair`, etc, and also make use of the `gmatutil` functions in the `DSPIPCustomSensor` class and its dependencies.
-- [ ] `Grid` C++ class: Ground point indices **must** start from 0 and increment in steps of 1. No other funny indexing is allowed. Modify this behaviour to allow for any type of indexing. I.e. let the user choose the indexing.
+- [ ] Pointing options, grid points: Change from pre-assumed index referencing to user-supplied Identifier referencing. 
 
 ### OrbitPy Tasks
 
@@ -64,5 +62,5 @@ Ensure the items in the below checklist are carried out before creating the pull
 - [ ] Make a C++ `SystemTestDriver`
 - [ ] Add unconventional sensor FOV geometry shapes GTests for `GMATCustomSensor` and `DSPIPCustomSensor` class.
 - [ ] Rename `TATCException` to `PropcovCppException`
-- [ ] Add GTests for `Spacecraft`, `CoverageChecker`, `NadirPointingAttitude` and other classes. (There are in total 26 propcov-cpp active classes, of which currently there are GTests ofr 15 of these classes. Some tests in the `tests/tests-cpp/old` folder can be rewritten into the GTest format.)
+- [ ] Add GTests for `Spacecraft`, `CoverageChecker`, `NadirPointingAttitude` and other classes. (There are in total 26 propcov-cpp active classes, of which currently there are GTests for 15 of these classes. Some tests in the `tests/tests-cpp/old/` folder can be rewritten into the GTest format.)
 - [ ] Consider avoiding virtual functions since it has runtime costs associated with it??
