@@ -17,7 +17,7 @@ When resolving issues, making revisions or adding new features, make updates in 
 After completion of the update, create a pull-request to the Master branch. 
 Ensure the items in the below checklist are carried out before creating the pull-request.
 
-**Checklist before creating pull-request to the Master branch**
+### Checklist before creating pull-request to the Master branch
 
 *Code style*
 
