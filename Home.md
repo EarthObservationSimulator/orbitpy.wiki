@@ -29,9 +29,9 @@ Ensure the items in the below checklist are carried out before creating the pull
 
 *Testing*
 
-- [ ] Add tests which validate revisions. Add both unit-tests and tests at a module level. For the `propcov` C++ library, add GTests in the `.propcov/tests/tests-cpp/` folder, and for OrbitPy add tests in the `./tests/` folder.
-- [ ] Make and run **all** the Gtests of the `propcov` library.
-- [ ] Run **all** the python tests of the OrbitPy package.
+- [ ] Add tests which validate revisions. Add both unit-tests and tests at a module level. For the `propcov` C++ library, add GTests in the `./propcov/tests/tests-cpp/` folder, and for OrbitPy add tests in the `./tests/` folder.
+- [ ] Make and run **all** the Gtests of the `propcov` library. Ensure they pass.
+- [ ] Run **all** the python tests of the OrbitPy package. Ensure they pass.
 
 *Documentation*
 
@@ -44,6 +44,7 @@ Ensure the items in the below checklist are carried out before creating the pull
 * [Branch `GridRefactor` description](https://github.com/EarthObservationSimulator/orbitpy/wiki/Branch-GridRefactor-description)
 
 ## Main tasks
+These are a list of tasks (issues, new features, etc.) which are of focus in the development.
 
 ### Critical issues to be resolved
 
@@ -54,7 +55,7 @@ Ensure the items in the below checklist are carried out before creating the pull
 ### OrbitPy Tasks
 
 - [ ] Incorporate artificial image synthesis involving the propcov classes `DiscretizedSensor`, `Projector` and the orbitpy `SensorPixelProjection` module. Add python-tests.
-- [ ] Search for ‘Vinay’ and ‘TODO’ over all the files.
+- [ ] Search for ‘Vinay’ and ‘TODO’ over all the files. Resolve any associated issues.
 
 ### Propcov-cpp Tasks
 
