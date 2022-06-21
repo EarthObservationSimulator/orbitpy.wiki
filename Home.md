@@ -46,7 +46,7 @@ Ensure the items in the below checklist are carried out before creating the pull
 ## Main tasks
 These are a list of tasks (issues, new features, etc.) which are of focus in the development.
 
-### Critical issues to be resolved
+### Critical issues
 
 - [ ] `Grid` C++ class: Longitude values should be in the range -pi to pi and cannot be in the range 0 to 2pi. Change this behavior. https://github.com/EarthObservationSimulator/orbitpy/issues/1
 - [ ] Make use of `gmatutil` data-structures instead of `Angle Pair`, etc, and also make use of the `gmatutil` functions in the `DSPIPCustomSensor` class and its dependencies.
